@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All Campaigns — Frontend Task</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scrim" aria-hidden="true"></div>
+  <div class="app">
+
+    <!-- ===================== SIDEBAR ===================== -->
+    <aside class="sidebar" aria-label="Primary">
+      <div class="sidebar__top">
+        <a class="sidebar__brand" href="index.html">
+          <span class="sidebar__logo" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M9 4h11v11"/></svg>
+          </span>
+          Frontend Task
+        </a>
+        <button class="sidebar__collapse" data-menu-close aria-label="Collapse menu">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="14" height="12" rx="2"/><path d="M7 3v12"/></svg>
+        </button>
+      </div>
+
+      <nav class="sidebar__nav">
+        <a class="sidebar__item is-active" href="screen-1.html" aria-current="page">
+          <svg class="sidebar__icon" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 15 4v13L3 12z"/><path d="M15 7l3 1v5l-3 1"/></svg>
+          Campaign
+        </a>
+      </nav>
+
+      <div class="sidebar__spacer"></div>
+
+      <div class="sidebar__user">
+        <div class="sidebar__user-row">
+          <img class="sidebar__avatar avatar-dot" src="https://i.pravatar.cc/80?img=12" alt="John Doe avatar" />
+          <div>
+            <div class="sidebar__user-name">John Doe</div>
+            <div class="sidebar__user-role">Admin</div>
+          </div>
+          <button class="sidebar__logout" aria-label="Log out">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3H4v14h7"/><path d="M9 10h9M15 7l3 3-3 3"/></svg>
+          </button>
+        </div>
+        <div>
+          <div class="sidebar__email-label">Email</div>
+          <div class="sidebar__email">johndoe@gmail.com</div>
+        </div>
+      </div>
+
+      <div class="theme-toggle">
+        <button class="theme-toggle__btn is-active" data-theme-btn="light" aria-label="Light theme">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="8" r="3.2"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3 3l1.4 1.4M11.6 11.6L13 13M13 3l-1.4 1.4M4.4 11.6L3 13"/></svg>
+          Light
+        </button>
+        <button class="theme-toggle__btn" data-theme-btn="dark" aria-label="Dark theme">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 9.2A5.5 5.5 0 0 1 6.8 2.5 5.5 5.5 0 1 0 13.5 9.2z"/></svg>
+          Dark
+        </button>
+      </div>
+    </aside>
+
+    <!-- ===================== MAIN ===================== -->
+    <main class="main">
+
+      <!-- Preview navigation -->
+      <nav class="preview-nav" aria-label="Preview screens">
+        <span class="preview-nav__label">Preview</span>
+        <a class="preview-nav__link is-active" href="screen-1.html">1 · Campaigns</a>
+        <a class="preview-nav__link" href="screen-2.html">2 · Audience</a>
+        <a class="preview-nav__link" href="screen-3.html">3 · Mapping</a>
+        <a class="preview-nav__link" href="screen-4.html">4 · Senders</a>
+        <a class="preview-nav__link" href="screen-5.html">5 · Stats</a>
+      </nav>
+
+      <!-- Header -->
+      <header class="header">
+        <div class="header__left">
+          <button class="header__menu-btn" data-menu-open aria-label="Open menu">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 5h14M3 10h14M3 15h14"/></svg>
+          </button>
+          <div class="breadcrumb">
+            <span class="breadcrumb__root">Campaign</span>
+          </div>
+        </div>
+        <div class="header__user">
+          <div class="header__user-meta">
+            <div class="header__user-name">John Doe</div>
+            <div class="header__user-role">Admin</div>
+          </div>
+          <img class="header__avatar avatar-dot" src="https://i.pravatar.cc/80?img=12" alt="John Doe avatar" />
+        </div>
+      </header>
+
+      <!-- Page content -->
+      <section class="page">
+        <div class="card__head">
+          <div>
+            <h1 class="section-title">All Campaigns List</h1>
+            <p class="section-sub">A quick look at all of your outreach initiatives.</p>
+          </div>
+          <button class="btn btn--primary">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg>
+            New Campaign
+          </button>
+        </div>
+
+        <div class="flex items-center justify-between wrap gap-12">
+          <div class="flex items-center gap-12 wrap">
+            <select class="select" aria-label="Filter by channel">
+              <option>Channel</option><option>LinkedIn</option><option>Email</option>
+            </select>
+            <select class="select" aria-label="Filter by status">
+              <option>Status</option><option>Running</option><option>Paused</option>
+            </select>
+            <button class="btn btn--outline">Clear All</button>
+          </div>
+          <button class="btn btn--ghost">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a5 5 0 0 1 .5-9.9A6 6 0 0 1 16 5a4 4 0 0 1-.5 8H12"/><path d="M9 11v6M6.5 14 9 11l2.5 3"/></svg>
+            Export List
+          </button>
+        </div>
+
+        <div class="card">
+          <div class="table-wrap">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th style="width:44px;"><span class="checkbox" data-check aria-label="Select all"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5 5 9l4.5-5"/></svg></span></th>
+                  <th>All Campaigns</th>
+                  <th>CRM</th>
+                  <th>Invites Sent</th>
+                  <th>Reply Rate</th>
+                  <th>Email Sent</th>
+                  <th>Sender</th>
+                  <th>Status</th>
+                  <th>Daily Limit</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- Row template repeated with varied data -->
+                <tr>
+                  <td><span class="checkbox" data-check aria-label="Select row"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5 5 9l4.5-5"/></svg></span></td>
+                  <td>
+                    <div class="cell-strong">Tech Founder <span class="channel-tag">LinkedIn</span> <span class="channel-tag">Email</span></div>
+                    <div class="cell-sub">Created On: 21 Jan, 2026</div>
+                  </td>
+                  <td><span class="badge badge--warning"><span class="dot dot--warning"></span> Synced</span><div class="cell-sub">2h ago</div></td>
+                  <td><div class="cell-strong">265</div><div class="cell-sub">15% Accepted</div></td>
+                  <td><div class="cell-strong">125</div><div class="cell-sub">10% Received</div></td>
+                  <td><div class="cell-strong">400</div><div class="cell-sub">10% Mail Opened</div></td>
+                  <td><div class="avatar-stack"><img src="https://i.pravatar.cc/60?img=5" alt=""><img src="https://i.pravatar.cc/60?img=8" alt=""></div></td>
+                  <td><span class="badge badge--running"><svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 3v6M8 3v6"/></svg> Running</span></td>
+                  <td><span class="limit-chip">40 invites/day</span></td>
+                  <td>
+                    <div class="kebab-wrap">
+                      <button class="kebab" data-kebab aria-label="Row actions">
+                        <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><circle cx="10" cy="4" r="1.6"/><circle cx="10" cy="10" r="1.6"/><circle cx="10" cy="16" r="1.6"/></svg>
+                      </button>
+                      <div class="menu">
+                        <button class="menu__item"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16V8M8 16V4M13 16v-6"/></svg> View Analytics</button>
+                        <button class="menu__item"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="5" r="2"/><circle cx="13" cy="13" r="2"/><path d="M7 5h4a2 2 0 0 1 2 2v4"/></svg> Edit Sequence</button>
+                        <button class="menu__item"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="10" height="10" rx="2"/><path d="M4 12V4a2 2 0 0 1 2-2h6"/></svg> Duplicate</button>
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><span class="checkbox" data-check aria-label="Select row"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5 5 9l4.5-5"/></svg></span></td>
+                  <td>
+                    <div class="cell-strong">Growth Ca… <span class="channel-tag">LinkedIn</span> <span class="channel-tag">Email</span></div>
+                    <div class="cell-sub">Created On: 21 Jan, 2026</div>
+                  </td>
+                  <td><button class="btn btn--outline" style="padding:8px 14px;font-size:.82rem;">Sync to CRM</button></td>
+                  <td><div class="cell-strong">265</div><div class="cell-sub">15% Accepted</div></td>
+                  <td><div class="cell-strong">125</div><div class="cell-sub">10% Received</div></td>
+                  <td><div class="cell-strong">400</div><div class="cell-sub">10% Mail Opened</div></td>
+                  <td><div class="avatar-stack"><img src="https://i.pravatar.cc/60?img=15" alt=""><img src="https://i.pravatar.cc/60?img=33" alt=""></div></td>
+                  <td><span class="badge badge--running"><svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 3v6M8 3v6"/></svg> Running</span></td>
+                  <td><span class="limit-chip">40 invites/day</span></td>
+                  <td><div class="kebab-wrap"><button class="kebab" data-kebab aria-label="Row actions"><svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><circle cx="10" cy="4" r="1.6"/><circle cx="10" cy="10" r="1.6"/><circle cx="10" cy="16" r="1.6"/></svg></button><div class="menu"><button class="menu__item">View Analytics</button><button class="menu__item">Edit Sequence</button><button class="menu__item">Duplicate</button></div></div></td>
+                </tr>
+                <tr>
+                  <td><span class="checkbox" data-check aria-label="Select row"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5 5 9l4.5-5"/></svg></span></td>
+                  <td>
+                    <div class="cell-strong">Campaign P… <span class="channel-tag">LinkedIn</span> <span class="channel-tag">Email</span></div>
+                    <div class="cell-sub">Created On: 21 Jan, 2026</div>
+                  </td>
+                  <td><button class="btn btn--outline" style="padding:8px 14px;font-size:.82rem;">Sync to CRM</button></td>
+                  <td><div class="cell-strong">265</div><div class="cell-sub">15% Accepted</div></td>
+                  <td><div class="cell-strong">125</div><div class="cell-sub">10% Received</div></td>
+                  <td><div class="cell-strong">400</div><div class="cell-sub">10% Mail Opened</div></td>
+                  <td><div class="avatar-stack"><img src="https://i.pravatar.cc/60?img=20" alt=""><img src="https://i.pravatar.cc/60?img=51" alt=""></div></td>
+                  <td><span class="badge badge--running"><svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 3v6M8 3v6"/></svg> Running</span></td>
+                  <td><span class="limit-chip">40 invites/day</span></td>
+                  <td><div class="kebab-wrap"><button class="kebab" data-kebab aria-label="Row actions"><svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><circle cx="10" cy="4" r="1.6"/><circle cx="10" cy="10" r="1.6"/><circle cx="10" cy="16" r="1.6"/></svg></button><div class="menu"><button class="menu__item">View Analytics</button><button class="menu__item">Edit Sequence</button><button class="menu__item">Duplicate</button></div></div></td>
+                </tr>
+                <tr>
+                  <td><span class="checkbox" data-check aria-label="Select row"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5 5 9l4.5-5"/></svg></span></td>
+                  <td>
+                    <div class="cell-strong">Lead Engine <span class="channel-tag">LinkedIn</span> <span class="channel-tag">Email</span></div>
+                    <div class="cell-sub">Created On: 21 Jan, 2026</div>
+                  </td>
+                  <td><span class="badge badge--warning"><span class="dot dot--warning"></span> Synced</span><div class="cell-sub">1d ago</div></td>
+                  <td><div class="cell-strong">265</div><div class="cell-sub">15% Accepted</div></td>
+                  <td><div class="cell-strong">125</div><div class="cell-sub">10% Received</div></td>
+                  <td><div class="cell-strong">400</div><div class="cell-sub">10% Mail Opened</div></td>
+                  <td><div class="avatar-stack"><img src="https://i.pravatar.cc/60?img=13" alt=""><img src="https://i.pravatar.cc/60?img=60" alt=""></div></td>
+                  <td><span class="badge badge--running"><svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 3v6M8 3v6"/></svg> Running</span></td>
+                  <td><span class="limit-chip">40 invites/day</span></td>
+                  <td><div class="kebab-wrap"><button class="kebab" data-kebab aria-label="Row actions"><svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><circle cx="10" cy="4" r="1.6"/><circle cx="10" cy="10" r="1.6"/><circle cx="10" cy="16" r="1.6"/></svg></button><div class="menu"><button class="menu__item">View Analytics</button><button class="menu__item">Edit Sequence</button><button class="menu__item">Duplicate</button></div></div></td>
+                </tr>
+                <tr>
+                  <td><span class="checkbox" data-check aria-label="Select row"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5 5 9l4.5-5"/></svg></span></td>
+                  <td>
+                    <div class="cell-strong">Campaign Hub <span class="channel-tag">LinkedIn</span> <span class="channel-tag">Email</span></div>
+                    <div class="cell-sub">Created On: 21 Jan, 2026</div>
+                  </td>
+                  <td><span class="badge badge--warning"><span class="dot dot--warning"></span> Synced</span><div class="cell-sub">5h ago</div></td>
+                  <td><div class="cell-strong">265</div><div class="cell-sub">15% Accepted</div></td>
+                  <td><div class="cell-strong">125</div><div class="cell-sub">10% Received</div></td>
+                  <td><div class="cell-strong">400</div><div class="cell-sub">10% Mail Opened</div></td>
+                  <td><div class="avatar-stack"><img src="https://i.pravatar.cc/60?img=45" alt=""><img src="https://i.pravatar.cc/60?img=11" alt=""></div></td>
+                  <td><span class="badge badge--running"><svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 3v6M8 3v6"/></svg> Running</span></td>
+                  <td><span class="limit-chip">40 invites/day</span></td>
+                  <td>
+                    <div class="kebab-wrap">
+                      <button class="kebab is-open" data-kebab aria-label="Row actions"><svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><circle cx="10" cy="4" r="1.6"/><circle cx="10" cy="10" r="1.6"/><circle cx="10" cy="16" r="1.6"/></svg></button>
+                      <div class="menu is-open">
+                        <button class="menu__item"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16V8M8 16V4M13 16v-6"/></svg> View Analytics</button>
+                        <button class="menu__item"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="5" r="2"/><circle cx="13" cy="13" r="2"/><path d="M7 5h4a2 2 0 0 1 2 2v4"/></svg> Edit Sequence</button>
+                        <button class="menu__item"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="10" height="10" rx="2"/><path d="M4 12V4a2 2 0 0 1 2-2h6"/></svg> Duplicate</button>
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><span class="checkbox" data-check aria-label="Select row"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5 5 9l4.5-5"/></svg></span></td>
+                  <td>
+                    <div class="cell-strong">Tech Founder <span class="channel-tag">LinkedIn</span> <span class="channel-tag">Email</span></div>
+                    <div class="cell-sub">Created On: 21 Jan, 2026</div>
+                  </td>
+                  <td><span class="badge badge--warning"><span class="dot dot--warning"></span> Synced</span><div class="cell-sub">6h ago</div></td>
+                  <td><div class="cell-strong">265</div><div class="cell-sub">15% Accepted</div></td>
+                  <td><div class="cell-strong">125</div><div class="cell-sub">10% Received</div></td>
+                  <td><div class="cell-strong">400</div><div class="cell-sub">10% Mail Opened</div></td>
+                  <td><div class="avatar-stack"><img src="https://i.pravatar.cc/60?img=5" alt=""><img src="https://i.pravatar.cc/60?img=8" alt=""></div></td>
+                  <td><span class="badge badge--running"><svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 3v6M8 3v6"/></svg> Running</span></td>
+                  <td><span class="limit-chip">40 invites/day</span></td>
+                  <td><div class="kebab-wrap"><button class="kebab" data-kebab aria-label="Row actions"><svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><circle cx="10" cy="4" r="1.6"/><circle cx="10" cy="10" r="1.6"/><circle cx="10" cy="16" r="1.6"/></svg></button><div class="menu"><button class="menu__item">View Analytics</button><button class="menu__item">Edit Sequence</button><button class="menu__item">Duplicate</button></div></div></td>
+                </tr>
+                <tr>
+                  <td><span class="checkbox" data-check aria-label="Select row"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5 5 9l4.5-5"/></svg></span></td>
+                  <td>
+                    <div class="cell-strong">Tech Founder <span class="channel-tag">LinkedIn</span> <span class="channel-tag">Email</span></div>
+                    <div class="cell-sub">Created On: 21 Jan, 2026</div>
+                  </td>
+                  <td><span class="badge badge--warning"><span class="dot dot--warning"></span> Synced</span><div class="cell-sub">6h ago</div></td>
+                  <td><div class="cell-strong">265</div><div class="cell-sub">15% Accepted</div></td>
+                  <td><div class="cell-strong">125</div><div class="cell-sub">10% Received</div></td>
+                  <td><div class="cell-strong">400</div><div class="cell-sub">10% Mail Opened</div></td>
+                  <td><div class="avatar-stack"><img src="https://i.pravatar.cc/60?img=5" alt=""><img src="https://i.pravatar.cc/60?img=8" alt=""></div></td>
+                  <td><span class="badge badge--running"><svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 3v6M8 3v6"/></svg> Running</span></td>
+                  <td><span class="limit-chip">40 invites/day</span></td>
+                  <td><div class="kebab-wrap"><button class="kebab" data-kebab aria-label="Row actions"><svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><circle cx="10" cy="4" r="1.6"/><circle cx="10" cy="10" r="1.6"/><circle cx="10" cy="16" r="1.6"/></svg></button><div class="menu"><button class="menu__item">View Analytics</button><button class="menu__item">Edit Sequence</button><button class="menu__item">Duplicate</button></div></div></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

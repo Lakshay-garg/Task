@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Define Audience — Frontend Task</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scrim" aria-hidden="true"></div>
+  <div class="app">
+    <aside class="sidebar" aria-label="Primary">
+      <div class="sidebar__top">
+        <a class="sidebar__brand" href="index.html">
+          <span class="sidebar__logo" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M9 4h11v11"/></svg></span>
+          Frontend Task
+        </a>
+        <button class="sidebar__collapse" data-menu-close aria-label="Collapse menu"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="14" height="12" rx="2"/><path d="M7 3v12"/></svg></button>
+      </div>
+      <nav class="sidebar__nav">
+        <a class="sidebar__item is-active" href="screen-2.html" aria-current="page"><svg class="sidebar__icon" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 15 4v13L3 12z"/><path d="M15 7l3 1v5l-3 1"/></svg> Campaign</a>
+      </nav>
+      <div class="sidebar__spacer"></div>
+      <div class="sidebar__user">
+        <div class="sidebar__user-row">
+          <img class="sidebar__avatar avatar-dot" src="https://i.pravatar.cc/80?img=12" alt="John Doe avatar" />
+          <div><div class="sidebar__user-name">John Doe</div><div class="sidebar__user-role">Admin</div></div>
+          <button class="sidebar__logout" aria-label="Log out"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3H4v14h7"/><path d="M9 10h9M15 7l3 3-3 3"/></svg></button>
+        </div>
+        <div><div class="sidebar__email-label">Email</div><div class="sidebar__email">johndoe@gmail.com</div></div>
+      </div>
+      <div class="theme-toggle">
+        <button class="theme-toggle__btn is-active" data-theme-btn="light" aria-label="Light theme"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="8" r="3.2"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3 3l1.4 1.4M11.6 11.6L13 13M13 3l-1.4 1.4M4.4 11.6L3 13"/></svg> Light</button>
+        <button class="theme-toggle__btn" data-theme-btn="dark" aria-label="Dark theme"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 9.2A5.5 5.5 0 0 1 6.8 2.5 5.5 5.5 0 1 0 13.5 9.2z"/></svg> Dark</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <nav class="preview-nav" aria-label="Preview screens">
+        <span class="preview-nav__label">Preview</span>
+        <a class="preview-nav__link" href="screen-1.html">1 · Campaigns</a>
+        <a class="preview-nav__link is-active" href="screen-2.html">2 · Audience</a>
+        <a class="preview-nav__link" href="screen-3.html">3 · Mapping</a>
+        <a class="preview-nav__link" href="screen-4.html">4 · Senders</a>
+        <a class="preview-nav__link" href="screen-5.html">5 · Stats</a>
+      </nav>
+
+      <header class="header">
+        <div class="header__left">
+          <button class="header__menu-btn" data-menu-open aria-label="Open menu"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
+          <div class="breadcrumb"><span class="breadcrumb__root">Campaign</span><span class="breadcrumb__sep">›</span><span class="breadcrumb__current">Advance Campaign</span></div>
+        </div>
+        <div class="header__user">
+          <div class="header__user-meta"><div class="header__user-name">John Doe</div><div class="header__user-role">Admin</div></div>
+          <img class="header__avatar avatar-dot" src="https://i.pravatar.cc/80?img=12" alt="John Doe avatar" />
+        </div>
+      </header>
+
+      <section class="page">
+        <!-- Stepper -->
+        <div class="stepper" role="list" aria-label="Campaign steps">
+          <div class="stepper__step is-active" role="listitem">
+            <span class="stepper__icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5l2 2 3-3M3 11l2 2 3-3M11 5h6M11 11h6"/></svg></span>
+            <span>Define Target Audience</span>
+          </div>
+          <span class="stepper__sep">›</span>
+          <div class="stepper__step" role="listitem">
+            <span class="stepper__icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="6" r="3"/><path d="M2 17c0-3.3 2.7-5 6-5M14 8l2 2 3-3"/></svg></span>
+            <span>Sender Profiles</span>
+          </div>
+          <span class="stepper__sep">›</span>
+          <div class="stepper__step" role="listitem">
+            <span class="stepper__icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="3"/><path d="M10 2v2M10 16v2M2 10h2M16 10h2M4.5 4.5l1.5 1.5M14 14l1.5 1.5M15.5 4.5 14 6M6 14l-1.5 1.5"/></svg></span>
+            <span>Settings</span>
+          </div>
+          <span class="stepper__sep">›</span>
+          <div class="stepper__step" role="listitem">
+            <span class="stepper__icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="14" height="14" rx="2"/><path d="M3 7h14M7 3v14"/></svg></span>
+            <span>Stats</span>
+          </div>
+        </div>
+
+        <!-- Import method accordion -->
+        <div class="accordion">
+          <div class="acc-rail" aria-hidden="true"></div>
+          <div class="acc-item">
+            <span class="acc-node acc-node--open" aria-hidden="true"></span>
+            <div class="acc-head">
+              <span class="acc-head__title">Choose Import Method</span>
+              <button class="acc-head__chev" aria-label="Collapse"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 11 5-5 5 5"/></svg></button>
+            </div>
+
+            <div class="import-grid" style="margin-top:16px;">
+              <button class="import-card is-selected" aria-pressed="true">
+                <span class="import-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 5a2 2 0 1 1-4-.02 2 2 0 0 1 4 .02M7 8.48H3V21h4zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91z"/></svg></span>
+                <span class="import-card__title">LinkedIn Search</span>
+                <span class="import-card__desc">(Basic, Sales Nav, Post, Group or Event URL)</span>
+              </button>
+
+              <button class="import-card">
+                <span class="import-card__icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="14" height="13" rx="2"/><path d="M3 8h14M7 2v3M13 2v3"/></svg></span>
+                <span class="import-card__title">Upload CSV File</span>
+                <span class="import-card__desc">Upload LinkedIn profiles via CSV. <a href="screen-3.html">Download Sample</a></span>
+              </button>
+
+              <button class="import-card">
+                <span class="import-card__icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="6" r="3"/><path d="M2 17c0-3 2.5-5 5-5M13 7h5M13 11h5M13 15h3"/></svg></span>
+                <span class="import-card__title">Lead Lists</span>
+                <span class="import-card__desc">Use Lead Finder to find audience.</span>
+              </button>
+
+              <button class="import-card">
+                <span class="import-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 5a2 2 0 1 1-4-.02 2 2 0 0 1 4 .02M7 8.48H3V21h4zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91z"/></svg></span>
+                <span class="import-card__title">Inbound Webhook</span>
+                <span class="import-card__desc">Sync leads from Zapier, n8n, Make in real time.</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="actions-row">
+          <a class="btn btn--soft" href="screen-3.html">Next</a>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
